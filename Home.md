@@ -1,1 +1,1 @@
-Welcome to the lit wiki!
+Check screenshosts: [Screenshots](https://github.com/prograils/lit/wiki/Screenshots)
