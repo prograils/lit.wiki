@@ -28,7 +28,7 @@ Lit.authentication_function = :authenticate_admin!
 Lit.authentication_verification = :admin_signed_in?
 ```
 
-Another possibility could be to restrict the access through the routes:
+Additionally, you can restrict the routes as well.
 
 ``` ruby
 authenticate :user, lambda { |u| u.admin? } do
