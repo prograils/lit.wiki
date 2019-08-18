@@ -1,4 +1,4 @@
-# Ignore keys from external libraries
+## Ignore keys from external libraries
 
 Add the following to your lit config file
 
