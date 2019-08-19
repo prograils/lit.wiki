@@ -1,4 +1,6 @@
-## Ignore keys from external libraries
+## Ignore keys 
+
+This can be used to ignore keys from external libraries (in case they are properly namespaced at least).
 
 Add the following to your lit config file
 
