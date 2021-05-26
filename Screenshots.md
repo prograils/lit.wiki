@@ -1,11 +1,28 @@
-### Dashboard
-![Dashboard](http://i45.tinypic.com/6sxk4y.jpg)
+[YouTube description - new functionalities guide](https://www.youtube.com/watch?v=_T9Kg05VvLI)
 
-### List
-![Localizations list](http://i48.tinypic.com/6oevkk.png)
+### List of translations:
 
-### Filter and edit
-![Filter and edit](http://i50.tinypic.com/2rw6n83.png)
+![lit list of translations](https://prograils-com-stuff.s3.amazonaws.com/lit/lit-list.png)
 
-### Starred
-![Starred](http://i47.tinypic.com/2zp8idv.png)
+
+### WYSIWYG:
+
+Automatically enabled for translation keys ending with `_html`:
+
+![lit wysiwyg](https://prograils-com-stuff.s3.amazonaws.com/lit/lit-wysiwyg.png)
+
+### Versioning:
+
+![lit versioning](https://prograils-com-stuff.s3.amazonaws.com/lit/lit-versions.png)
+
+### Shows where key was rendered:
+
+![lit shows where key was rendered](https://prograils-com-stuff.s3.amazonaws.com/lit/lit-occurances.png)
+
+### List all translation keys in rendered page:
+
+![lit List all translation keys in rendered page](https://prograils-com-stuff.s3.amazonaws.com/lit/lit-rendered.png)
+
+### Live translation:
+
+![lit live translation](https://prograils-com-stuff.s3.amazonaws.com/lit/lit-front.gif)
